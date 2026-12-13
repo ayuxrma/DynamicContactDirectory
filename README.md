@@ -2,7 +2,7 @@
 
 A dual-interface **Contact Management System** built with **Java** (custom singly linked list, OOP, and CSV persistence) alongside a responsive **HTML, CSS, and JavaScript** web interface.
 
-🔗 **Live Web Demo:** [Open Dynamic Contact Directory](https://iusharmaa.github.io/DynamicContactDirectory/)
+🔗 **Live Web Demo:** [Open Dynamic Contact Directory](https://ayuxrma.github.io/DynamicContactDirectory/)
 
 ---
 
