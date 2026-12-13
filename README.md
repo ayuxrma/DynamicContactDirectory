@@ -1,6 +1,6 @@
 # Dynamic Contact Directory
 
-A dual-interface **Contact Management System** built with **Java** (custom singly linked list, OOP, and CSV persistence) alongside a responsive **HTML, CSS, and JavaScript** web interface[cite: 8, 9, 11].
+A dual-interface **Contact Management System** built with **Java** (custom singly linked list, OOP, and CSV persistence) alongside a responsive **HTML, CSS, and JavaScript** web interface.
 
 🔗 **Live Web Demo:** [Open Dynamic Contact Directory](https://iusharmaa.github.io/DynamicContactDirectory/)
 
@@ -15,9 +15,9 @@ A dual-interface **Contact Management System** built with **Java** (custom singl
 ---
 
 ## Tech Stack
-- **Backend / Console Logic:** Java (Core OOP, Custom Singly Linked List, File I/O with `BufferedReader` / `BufferedWriter`)[cite: 1, 8, 10]
-- **Frontend / Web UI:** HTML5, CSS3, Vanilla JavaScript (`localStorage` state persistence)[cite: 1, 11]
-- **IDE & Version Control:** IntelliJ IDEA, Git, GitHub[cite: 1, 9, 10]
+- **Backend / Console Logic:** Java (Core OOP, Custom Singly Linked List, File I/O with `BufferedReader` / `BufferedWriter`)
+- **Frontend / Web UI:** HTML5, CSS3, Vanilla JavaScript (`localStorage` state persistence)
+- **IDE & Version Control:** IntelliJ IDEA, Git, GitHub
 
 ---
 
