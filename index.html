@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Contact Directory</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="page-wrapper">
+    <div class="container">
+        <!-- Top Header -->
+        <header class="app-header">
+            <div class="logo-badge">CD</div>
+            <div>
+                <h1>Dynamic Contact Directory</h1>
+                <p>Organize, search, and sort your contacts effortlessly</p>
+            </div>
+        </header>
+
+        <!-- Add Contact Card -->
+        <section class="card">
+            <div class="card-header">
+                <h2>Add New Contact</h2>
+            </div>
+            <form id="contactForm" novalidate>
+                <div class="form-grid">
+                    <div class="input-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" placeholder="Enter name" required />
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="text" id="phone" placeholder="e.g. **********" required />
+                    </div>
+                    <div class="input-group">
+                        <label for="category">Category</label>
+                        <select id="category">
+                            <option value="General">General</option>
+                            <option value="Family">Family</option>
+                            <option value="College">College</option>
+                            <option value="Work">Work</option>
+                        </select>
+                    </div>
+                    <div class="input-group btn-align">
+                        <button type="submit" class="primary-btn">+ Add Contact</button>
+                    </div>
+                </div>
+                <p id="message" class="message" aria-live="polite"></p>
+            </form>
+        </section>
+
+        <!-- Directory Card -->
+        <section class="card">
+            <div class="directory-top">
+                <div class="title-with-count">
+                    <h2>Saved Contacts</h2>
+                    <span id="contactCount" class="count-pill">0</span>
+                </div>
+
+                <div class="filter-tabs" id="categoryTabs">
+                    <button type="button" class="tab active" data-category="All">All</button>
+                    <button type="button" class="tab" data-category="General">General</button>
+                    <button type="button" class="tab" data-category="Family">Family</button>
+                    <button type="button" class="tab" data-category="College">College</button>
+                    <button type="button" class="tab" data-category="Work">Work</button>
+                </div>
+            </div>
+
+            <div class="controls">
+                <div class="search-box">
+                    <span class="search-icon">&#128269;</span>
+                    <input
+                            type="text"
+                            id="searchInput"
+                            placeholder="Search by name, phone number, or category..."
+                    />
+                </div>
+                <select id="sortSelect" aria-label="Sort contacts">
+                    <option value="default">Sort: Recent Order</option>
+                    <option value="asc">Sort: Name (A &rarr; Z)</option>
+                    <option value="desc">Sort: Name (Z &rarr; A)</option>
+                </select>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Contact</th>
+                        <th>Phone</th>
+                        <th>Category</th>
+                        <th class="text-right">Action</th>
+                    </tr>
+                    </thead>
+                    <tbody id="contactTableBody"></tbody>
+                </table>
+            </div>
+
+            <div id="emptyState" class="empty-state">
+                <p class="empty-title">No contacts to display</p>
+                <p class="empty-sub">Add a contact above or clear your search filter.</p>
+            </div>
+        </section>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
