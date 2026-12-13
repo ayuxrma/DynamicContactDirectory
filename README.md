@@ -17,3 +17,5 @@ A Java console application for managing contacts dynamically using a custom node
 ## Tech Stack
 - **Language:** Java (Core OOP, Custom Linked Nodes, File I/O)
 - **IDE:** IntelliJ IDEA
+## Web Interface (HTML, CSS, JavaScript)
+- Open `index.html` in any browser to add, filter by category, search, sort (A–Z / Z–A), and delete contacts using `localStorage`.
